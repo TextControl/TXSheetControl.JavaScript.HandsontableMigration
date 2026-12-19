@@ -1,0 +1,8 @@
+node_modules/
+public/sheet/
+*.license
+.env
+.env.*
+results/
+Data/
+package-lock.json

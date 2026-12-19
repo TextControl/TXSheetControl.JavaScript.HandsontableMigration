@@ -1,0 +1,8 @@
+[
+  { "id": "ORD-1001", "product": "Desk lamp", "quantity": 12, "unitPrice": 49.5, "status": "Open", "dueDate": "2026-12-22", "approved": false },
+  { "id": "ORD-1002", "product": "Ergonomic chair", "quantity": 5, "unitPrice": 249, "status": "In progress", "dueDate": "2026-12-23", "approved": true },
+  { "id": "ORD-1003", "product": "Docking station", "quantity": 8, "unitPrice": 129, "status": "Open", "dueDate": "2026-12-28", "approved": false },
+  { "id": "ORD-1004", "product": "Monitor arm", "quantity": 10, "unitPrice": 79, "status": "Completed", "dueDate": "2026-12-20", "approved": true },
+  { "id": "ORD-1005", "product": "Keyboard set", "quantity": 15, "unitPrice": 59, "status": "Open", "dueDate": "2026-12-29", "approved": false },
+  { "id": "ORD-1006", "product": "Webcam", "quantity": 6, "unitPrice": 89, "status": "In progress", "dueDate": "2026-12-30", "approved": true }
+]

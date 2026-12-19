@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "version": "2.0.0",
+  "checks": [
+    "Typed JSON mapping and ISO dates",
+    "Initial SUM and ROUND results",
+    "Programmatic updates recalculate dependent totals",
+    "One undo restores the batched update",
+    "Redo restores the batched update",
+    "Sort moves complete records and adjusts formulas",
+    "ID-based update works after sorting",
+    "AutoFilter criteria retain all source records",
+    "Invalid quantity rejected atomically",
+    "Protected sheet permits its configured filter action",
+    "Protected formula cannot be overwritten",
+    "Unlocked inputs remain editable under protection",
+    "Native round trip retains values, rules, table, and cell-type settings",
+    "XLSX round trip retains IDs, dates, formulas, and validation rules",
+    "Formula catalogue contains the functions used by the sample"
+  ],
+  "initialTotal": 5080,
+  "updatedTotal": 5278,
+  "functionCount": 522,
+  "xlsxWarnings": [
+    {
+      "code": "EXTENSIONS_PRESERVED",
+      "message": "Worksheet extensions are preserved.",
+      "part": "xl/worksheets/sheet1.xml"
+    }
+  ],
+  "headlessBrowser": true
+}

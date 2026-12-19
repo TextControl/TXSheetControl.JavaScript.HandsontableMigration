@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Order entry with TX Sheet Control</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main>
+        <header>
+            <div>
+                <h1>Order entry</h1>
+                <p>Edit order details, filter by status, and save the records back to the application.</p>
+            </div>
+            <div class="summary" aria-live="polite">
+                <span>All orders total</span>
+                <output id="total">Loading…</output>
+                <small id="save-state">Loading orders</small>
+            </div>
+        </header>
+        <div class="toolbar" aria-label="Order actions">
+            <button id="sort" disabled>Sort by amount</button>
+            <button id="filter" disabled>Show open orders</button>
+            <button id="clear-filter" disabled>Show all orders</button>
+            <button id="protect" disabled>Protect calculated cells</button>
+            <button id="save" class="primary" disabled>Save records</button>
+            <button id="xlsx" disabled>Download Excel</button>
+        </div>
+        <div id="sheet"></div>
+        <p id="status" role="status">Preparing the spreadsheet…</p>
+        <details>
+            <summary>Verify the migration sample</summary>
+            <p>Run the checks in a separate headless browser workbook. Your open orders are unchanged.</p>
+            <button id="verify" disabled>Run verification</button>
+            <pre id="verification">No verification run yet.</pre>
+        </details>
+    </main>
+    <script src="sheet/tx-sheet-control.min.js"></script>
+    <script type="module" src="app.js"></script>
+</body>
+</html>

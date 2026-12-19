@@ -1,0 +1,3225 @@
+{
+  "version": "2.0.0",
+  "exports": [
+    "CHART_STYLES",
+    "CHART_TYPES",
+    "Cell",
+    "CellComments",
+    "CellTypeRegistry",
+    "ChartCollection",
+    "ChartHandle",
+    "DEFAULT_STYLE",
+    "Dashboard",
+    "DashboardAnalytics",
+    "DashboardCollection",
+    "DataConnections",
+    "Dimension",
+    "DimensionCollection",
+    "DrawingCollection",
+    "DrawingGroup",
+    "DrawingHandle",
+    "FORMULA_FUNCTIONS",
+    "FontManager",
+    "FontRegistry",
+    "LicenseError",
+    "MailMergeTemplate",
+    "NamedRangeCollection",
+    "OperationCanceledError",
+    "PivotTable",
+    "PivotTableCollection",
+    "Range",
+    "SHAPE_TYPES",
+    "SheetCollection",
+    "SheetControl",
+    "SheetPrint",
+    "SheetProtection",
+    "SheetValidation",
+    "SheetView",
+    "Spreadsheet",
+    "StreamType",
+    "Table",
+    "TableCollection",
+    "Workbook",
+    "WorkbookCalculation",
+    "WorkbookEvents",
+    "WorkbookSearch",
+    "Worksheet",
+    "barcodeCheckDigit",
+    "columnName",
+    "createDocumentLayout",
+    "createHttpDataProvider",
+    "createPrintLayout",
+    "defaultFontCatalogURL",
+    "encodeBarcode",
+    "englishResources",
+    "germanResources",
+    "getControl",
+    "getLanguageResources",
+    "getRegisteredLanguages",
+    "loadFontCatalog",
+    "paintScene",
+    "parseAddress",
+    "registerLanguage",
+    "renderBarcodePNG",
+    "renderBarcodeSVG",
+    "shapeGeometry",
+    "version"
+  ],
+  "functions": [
+    {
+      "name": "SUM",
+      "category": "Math",
+      "min": 1,
+      "max": 255
+    },
+    {
+      "name": "AVERAGE",
+      "category": "Statistics",
+      "min": 1,
+      "max": 255
+    },
+    {
+      "name": "MIN",
+      "category": "Statistics",
+      "min": 1,
+      "max": 255
+    },
+    {
+      "name": "MAX",
+      "category": "Statistics",
+      "min": 1,
+      "max": 255
+    },
+    {
+      "name": "COUNT",
+      "category": "Statistics",
+      "min": 1,
+      "max": 255
+    },
+    {
+      "name": "COUNTA",
+      "category": "Statistics",
+      "min": 1,
+      "max": 255
+    },
+    {
+      "name": "COUNTBLANK",
+      "category": "Statistics",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "SUMIF",
+      "category": "Conditional",
+      "min": 2,
+      "max": 3
+    },
+    {
+      "name": "COUNTIF",
+      "category": "Conditional",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "AVERAGEIF",
+      "category": "Conditional",
+      "min": 2,
+      "max": 3
+    },
+    {
+      "name": "SUMIFS",
+      "category": "Conditional",
+      "min": 3,
+      "max": 255
+    },
+    {
+      "name": "COUNTIFS",
+      "category": "Conditional",
+      "min": 2,
+      "max": 254
+    },
+    {
+      "name": "IF",
+      "category": "Logical",
+      "min": 2,
+      "max": 3
+    },
+    {
+      "name": "IFERROR",
+      "category": "Logical",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "AND",
+      "category": "Logical",
+      "min": 1,
+      "max": 255
+    },
+    {
+      "name": "OR",
+      "category": "Logical",
+      "min": 1,
+      "max": 255
+    },
+    {
+      "name": "NOT",
+      "category": "Logical",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "ROUND",
+      "category": "Math",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "ROUNDUP",
+      "category": "Math",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "ROUNDDOWN",
+      "category": "Math",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "ABS",
+      "category": "Math",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "MOD",
+      "category": "Math",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "CONCAT",
+      "category": "Text",
+      "min": 1,
+      "max": 253
+    },
+    {
+      "name": "LEFT",
+      "category": "Text",
+      "min": 1,
+      "max": 2
+    },
+    {
+      "name": "RIGHT",
+      "category": "Text",
+      "min": 1,
+      "max": 2
+    },
+    {
+      "name": "MID",
+      "category": "Text",
+      "min": 3,
+      "max": 3
+    },
+    {
+      "name": "LEN",
+      "category": "Text",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "TRIM",
+      "category": "Text",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "VLOOKUP",
+      "category": "Lookup",
+      "min": 3,
+      "max": 4
+    },
+    {
+      "name": "XLOOKUP",
+      "category": "Lookup",
+      "min": 3,
+      "max": 6
+    },
+    {
+      "name": "ACOS",
+      "category": "Math",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "ACOSH",
+      "category": "Math",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "ACOT",
+      "category": "Math",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "ACOTH",
+      "category": "Math",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "ASIN",
+      "category": "Math",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "ASINH",
+      "category": "Math",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "ATAN",
+      "category": "Math",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "ATANH",
+      "category": "Math",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "COS",
+      "category": "Math",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "COSH",
+      "category": "Math",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "COT",
+      "category": "Math",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "COTH",
+      "category": "Math",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "CSC",
+      "category": "Math",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "CSCH",
+      "category": "Math",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "EXP",
+      "category": "Math",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "INT",
+      "category": "Math",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "LN",
+      "category": "Math",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "LOG10",
+      "category": "Math",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "RADIANS",
+      "category": "Math",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "DEGREES",
+      "category": "Math",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "SEC",
+      "category": "Math",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "SECH",
+      "category": "Math",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "SIGN",
+      "category": "Math",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "SIN",
+      "category": "Math",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "SINH",
+      "category": "Math",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "SQRT",
+      "category": "Math",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "SQRTPI",
+      "category": "Math",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "TAN",
+      "category": "Math",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "TANH",
+      "category": "Math",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "PI",
+      "category": "Math",
+      "min": 0,
+      "max": 0
+    },
+    {
+      "name": "POWER",
+      "category": "Math",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "ATAN2",
+      "category": "Math",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "LOG",
+      "category": "Math",
+      "min": 1,
+      "max": 2
+    },
+    {
+      "name": "QUOTIENT",
+      "category": "Math",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "TRUNC",
+      "category": "Math",
+      "min": 1,
+      "max": 2
+    },
+    {
+      "name": "EVEN",
+      "category": "Math",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "ODD",
+      "category": "Math",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "FACT",
+      "category": "Math",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "FACTDOUBLE",
+      "category": "Math",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "COMBIN",
+      "category": "Statistics",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "COMBINA",
+      "category": "Statistics",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "PERMUT",
+      "category": "Statistics",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "PERMUTATIONA",
+      "category": "Statistics",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "MROUND",
+      "category": "Math",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "CEILING",
+      "category": "Math",
+      "min": 1,
+      "max": 3
+    },
+    {
+      "name": "CEILING.MATH",
+      "category": "Math",
+      "min": 1,
+      "max": 3
+    },
+    {
+      "name": "CEILING.PRECISE",
+      "category": "Math",
+      "min": 1,
+      "max": 3
+    },
+    {
+      "name": "ISO.CEILING",
+      "category": "Math",
+      "min": 1,
+      "max": 3
+    },
+    {
+      "name": "FLOOR",
+      "category": "Math",
+      "min": 1,
+      "max": 3
+    },
+    {
+      "name": "FLOOR.MATH",
+      "category": "Math",
+      "min": 1,
+      "max": 3
+    },
+    {
+      "name": "FLOOR.PRECISE",
+      "category": "Math",
+      "min": 1,
+      "max": 3
+    },
+    {
+      "name": "GCD",
+      "category": "Math",
+      "min": 1,
+      "max": 255
+    },
+    {
+      "name": "LCM",
+      "category": "Math",
+      "min": 1,
+      "max": 255
+    },
+    {
+      "name": "PRODUCT",
+      "category": "Math",
+      "min": 1,
+      "max": 255
+    },
+    {
+      "name": "SUMSQ",
+      "category": "Math",
+      "min": 1,
+      "max": 255
+    },
+    {
+      "name": "MULTINOMIAL",
+      "category": "Math",
+      "min": 1,
+      "max": 255
+    },
+    {
+      "name": "SUMPRODUCT",
+      "category": "Math",
+      "min": 1,
+      "max": 255
+    },
+    {
+      "name": "SUMX2MY2",
+      "category": "Math",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "SUMX2PY2",
+      "category": "Math",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "SUMXMY2",
+      "category": "Math",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "SERIESSUM",
+      "category": "Math",
+      "min": 4,
+      "max": 4
+    },
+    {
+      "name": "RAND",
+      "category": "Math",
+      "min": 0,
+      "max": 0
+    },
+    {
+      "name": "RANDBETWEEN",
+      "category": "Math",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "BASE",
+      "category": "Math",
+      "min": 2,
+      "max": 3
+    },
+    {
+      "name": "DECIMAL",
+      "category": "Math",
+      "min": 2,
+      "max": 3
+    },
+    {
+      "name": "ROMAN",
+      "category": "Math",
+      "min": 1,
+      "max": 2
+    },
+    {
+      "name": "ARABIC",
+      "category": "Math",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "MEDIAN",
+      "category": "Statistics",
+      "min": 1,
+      "max": 255
+    },
+    {
+      "name": "AVEDEV",
+      "category": "Statistics",
+      "min": 1,
+      "max": 255
+    },
+    {
+      "name": "DEVSQ",
+      "category": "Statistics",
+      "min": 1,
+      "max": 255
+    },
+    {
+      "name": "GEOMEAN",
+      "category": "Statistics",
+      "min": 1,
+      "max": 255
+    },
+    {
+      "name": "HARMEAN",
+      "category": "Statistics",
+      "min": 1,
+      "max": 255
+    },
+    {
+      "name": "KURT",
+      "category": "Statistics",
+      "min": 1,
+      "max": 255
+    },
+    {
+      "name": "SKEW",
+      "category": "Statistics",
+      "min": 1,
+      "max": 255
+    },
+    {
+      "name": "SKEW.P",
+      "category": "Statistics",
+      "min": 1,
+      "max": 255
+    },
+    {
+      "name": "VAR",
+      "category": "Statistics",
+      "min": 1,
+      "max": 255
+    },
+    {
+      "name": "VAR.S",
+      "category": "Statistics",
+      "min": 1,
+      "max": 255
+    },
+    {
+      "name": "VARP",
+      "category": "Statistics",
+      "min": 1,
+      "max": 255
+    },
+    {
+      "name": "VAR.P",
+      "category": "Statistics",
+      "min": 1,
+      "max": 255
+    },
+    {
+      "name": "STDEV",
+      "category": "Statistics",
+      "min": 1,
+      "max": 255
+    },
+    {
+      "name": "STDEV.S",
+      "category": "Statistics",
+      "min": 1,
+      "max": 255
+    },
+    {
+      "name": "STDEVP",
+      "category": "Statistics",
+      "min": 1,
+      "max": 255
+    },
+    {
+      "name": "STDEV.P",
+      "category": "Statistics",
+      "min": 1,
+      "max": 255
+    },
+    {
+      "name": "VARA",
+      "category": "Statistics",
+      "min": 1,
+      "max": 255
+    },
+    {
+      "name": "VARPA",
+      "category": "Statistics",
+      "min": 1,
+      "max": 255
+    },
+    {
+      "name": "STDEVA",
+      "category": "Statistics",
+      "min": 1,
+      "max": 255
+    },
+    {
+      "name": "STDEVPA",
+      "category": "Statistics",
+      "min": 1,
+      "max": 255
+    },
+    {
+      "name": "AVERAGEA",
+      "category": "Statistics",
+      "min": 1,
+      "max": 255
+    },
+    {
+      "name": "MINA",
+      "category": "Statistics",
+      "min": 1,
+      "max": 255
+    },
+    {
+      "name": "MAXA",
+      "category": "Statistics",
+      "min": 1,
+      "max": 255
+    },
+    {
+      "name": "LARGE",
+      "category": "Statistics",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "SMALL",
+      "category": "Statistics",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "PERCENTILE",
+      "category": "Statistics",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "PERCENTILE.INC",
+      "category": "Statistics",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "PERCENTILE.EXC",
+      "category": "Statistics",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "QUARTILE",
+      "category": "Statistics",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "QUARTILE.INC",
+      "category": "Statistics",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "QUARTILE.EXC",
+      "category": "Statistics",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "RANK",
+      "category": "Statistics",
+      "min": 2,
+      "max": 3
+    },
+    {
+      "name": "RANK.EQ",
+      "category": "Statistics",
+      "min": 2,
+      "max": 3
+    },
+    {
+      "name": "RANK.AVG",
+      "category": "Statistics",
+      "min": 2,
+      "max": 3
+    },
+    {
+      "name": "MODE",
+      "category": "Statistics",
+      "min": 1,
+      "max": 255
+    },
+    {
+      "name": "MODE.SNGL",
+      "category": "Statistics",
+      "min": 1,
+      "max": 255
+    },
+    {
+      "name": "TRIMMEAN",
+      "category": "Statistics",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "FISHER",
+      "category": "Statistics",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "FISHERINV",
+      "category": "Statistics",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "STANDARDIZE",
+      "category": "Statistics",
+      "min": 3,
+      "max": 3
+    },
+    {
+      "name": "CORREL",
+      "category": "Statistics",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "PEARSON",
+      "category": "Statistics",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "COVAR",
+      "category": "Statistics",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "COVARIANCE.P",
+      "category": "Statistics",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "COVARIANCE.S",
+      "category": "Statistics",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "SLOPE",
+      "category": "Statistics",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "INTERCEPT",
+      "category": "Statistics",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "RSQ",
+      "category": "Statistics",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "STEYX",
+      "category": "Statistics",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "FORECAST",
+      "category": "Statistics",
+      "min": 3,
+      "max": 3
+    },
+    {
+      "name": "FORECAST.LINEAR",
+      "category": "Statistics",
+      "min": 3,
+      "max": 3
+    },
+    {
+      "name": "TRUE",
+      "category": "Logical",
+      "min": 0,
+      "max": 0
+    },
+    {
+      "name": "FALSE",
+      "category": "Logical",
+      "min": 0,
+      "max": 0
+    },
+    {
+      "name": "IFNA",
+      "category": "Logical",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "IFS",
+      "category": "Logical",
+      "min": 2,
+      "max": 255
+    },
+    {
+      "name": "SWITCH",
+      "category": "Logical",
+      "min": 2,
+      "max": 255
+    },
+    {
+      "name": "XOR",
+      "category": "Logical",
+      "min": 1,
+      "max": 255
+    },
+    {
+      "name": "NA",
+      "category": "Information",
+      "min": 0,
+      "max": 0
+    },
+    {
+      "name": "ISERROR",
+      "category": "Information",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "ISERR",
+      "category": "Information",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "ISNA",
+      "category": "Information",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "ERROR.TYPE",
+      "category": "Information",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "ISBLANK",
+      "category": "Information",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "ISNUMBER",
+      "category": "Information",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "ISTEXT",
+      "category": "Information",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "ISNONTEXT",
+      "category": "Information",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "ISLOGICAL",
+      "category": "Information",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "ISREF",
+      "category": "Information",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "ISEVEN",
+      "category": "Information",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "ISODD",
+      "category": "Information",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "N",
+      "category": "Information",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "T",
+      "category": "Information",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "TYPE",
+      "category": "Information",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "ISFORMULA",
+      "category": "Information",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "FORMULATEXT",
+      "category": "Information",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "UPPER",
+      "category": "Text",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "LOWER",
+      "category": "Text",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "PROPER",
+      "category": "Text",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "CLEAN",
+      "category": "Text",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "EXACT",
+      "category": "Text",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "CHAR",
+      "category": "Text",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "UNICHAR",
+      "category": "Text",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "CODE",
+      "category": "Text",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "UNICODE",
+      "category": "Text",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "REPT",
+      "category": "Text",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "REPLACE",
+      "category": "Text",
+      "min": 4,
+      "max": 4
+    },
+    {
+      "name": "SUBSTITUTE",
+      "category": "Text",
+      "min": 3,
+      "max": 4
+    },
+    {
+      "name": "FIND",
+      "category": "Text",
+      "min": 2,
+      "max": 3
+    },
+    {
+      "name": "SEARCH",
+      "category": "Text",
+      "min": 2,
+      "max": 3
+    },
+    {
+      "name": "CONCATENATE",
+      "category": "Text",
+      "min": 1,
+      "max": 255
+    },
+    {
+      "name": "TEXTJOIN",
+      "category": "Text",
+      "min": 3,
+      "max": 255
+    },
+    {
+      "name": "VALUE",
+      "category": "Text",
+      "min": 1,
+      "max": 3
+    },
+    {
+      "name": "NUMBERVALUE",
+      "category": "Text",
+      "min": 1,
+      "max": 3
+    },
+    {
+      "name": "DOLLAR",
+      "category": "Text",
+      "min": 1,
+      "max": 2
+    },
+    {
+      "name": "FIXED",
+      "category": "Text",
+      "min": 1,
+      "max": 3
+    },
+    {
+      "name": "DATE",
+      "category": "Date & Time",
+      "min": 3,
+      "max": 3
+    },
+    {
+      "name": "TIME",
+      "category": "Date & Time",
+      "min": 3,
+      "max": 3
+    },
+    {
+      "name": "YEAR",
+      "category": "Date & Time",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "MONTH",
+      "category": "Date & Time",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "DAY",
+      "category": "Date & Time",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "HOUR",
+      "category": "Date & Time",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "MINUTE",
+      "category": "Date & Time",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "SECOND",
+      "category": "Date & Time",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "TODAY",
+      "category": "Date & Time",
+      "min": 0,
+      "max": 0
+    },
+    {
+      "name": "NOW",
+      "category": "Date & Time",
+      "min": 0,
+      "max": 0
+    },
+    {
+      "name": "DATEVALUE",
+      "category": "Date & Time",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "TIMEVALUE",
+      "category": "Date & Time",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "DAYS",
+      "category": "Date & Time",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "EDATE",
+      "category": "Date & Time",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "EOMONTH",
+      "category": "Date & Time",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "WEEKDAY",
+      "category": "Date & Time",
+      "min": 1,
+      "max": 2
+    },
+    {
+      "name": "ISOWEEKNUM",
+      "category": "Date & Time",
+      "min": 1,
+      "max": 2
+    },
+    {
+      "name": "WEEKNUM",
+      "category": "Date & Time",
+      "min": 1,
+      "max": 2
+    },
+    {
+      "name": "DATEDIF",
+      "category": "Date & Time",
+      "min": 3,
+      "max": 3
+    },
+    {
+      "name": "DAYS360",
+      "category": "Date & Time",
+      "min": 2,
+      "max": 3
+    },
+    {
+      "name": "YEARFRAC",
+      "category": "Date & Time",
+      "min": 2,
+      "max": 3
+    },
+    {
+      "name": "NETWORKDAYS",
+      "category": "Date & Time",
+      "min": 2,
+      "max": 4
+    },
+    {
+      "name": "NETWORKDAYS.INTL",
+      "category": "Date & Time",
+      "min": 2,
+      "max": 4
+    },
+    {
+      "name": "WORKDAY",
+      "category": "Date & Time",
+      "min": 2,
+      "max": 4
+    },
+    {
+      "name": "WORKDAY.INTL",
+      "category": "Date & Time",
+      "min": 2,
+      "max": 4
+    },
+    {
+      "name": "GAMMA",
+      "category": "Statistics",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "GAMMALN",
+      "category": "Statistics",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "GAMMALN.PRECISE",
+      "category": "Statistics",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "ERF",
+      "category": "Engineering",
+      "min": 1,
+      "max": 2
+    },
+    {
+      "name": "ERF.PRECISE",
+      "category": "Engineering",
+      "min": 1,
+      "max": 2
+    },
+    {
+      "name": "ERFC",
+      "category": "Engineering",
+      "min": 1,
+      "max": 2
+    },
+    {
+      "name": "ERFC.PRECISE",
+      "category": "Engineering",
+      "min": 1,
+      "max": 2
+    },
+    {
+      "name": "NORM.DIST",
+      "category": "Statistics",
+      "min": 4,
+      "max": 4
+    },
+    {
+      "name": "NORMDIST",
+      "category": "Statistics",
+      "min": 4,
+      "max": 4
+    },
+    {
+      "name": "NORM.S.DIST",
+      "category": "Statistics",
+      "min": 1,
+      "max": 2
+    },
+    {
+      "name": "NORMSDIST",
+      "category": "Statistics",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "NORM.INV",
+      "category": "Statistics",
+      "min": 3,
+      "max": 3
+    },
+    {
+      "name": "NORMINV",
+      "category": "Statistics",
+      "min": 3,
+      "max": 3
+    },
+    {
+      "name": "NORM.S.INV",
+      "category": "Statistics",
+      "min": 1,
+      "max": 3
+    },
+    {
+      "name": "NORMSINV",
+      "category": "Statistics",
+      "min": 1,
+      "max": 3
+    },
+    {
+      "name": "LOGNORM.DIST",
+      "category": "Statistics",
+      "min": 3,
+      "max": 4
+    },
+    {
+      "name": "LOGNORMDIST",
+      "category": "Statistics",
+      "min": 3,
+      "max": 3
+    },
+    {
+      "name": "LOGNORM.INV",
+      "category": "Statistics",
+      "min": 3,
+      "max": 3
+    },
+    {
+      "name": "LOGINV",
+      "category": "Statistics",
+      "min": 3,
+      "max": 3
+    },
+    {
+      "name": "BETA.DIST",
+      "category": "Statistics",
+      "min": 3,
+      "max": 6
+    },
+    {
+      "name": "BETADIST",
+      "category": "Statistics",
+      "min": 3,
+      "max": 6
+    },
+    {
+      "name": "BETA.INV",
+      "category": "Statistics",
+      "min": 3,
+      "max": 5
+    },
+    {
+      "name": "BETAINV",
+      "category": "Statistics",
+      "min": 3,
+      "max": 5
+    },
+    {
+      "name": "GAMMA.DIST",
+      "category": "Statistics",
+      "min": 4,
+      "max": 4
+    },
+    {
+      "name": "GAMMADIST",
+      "category": "Statistics",
+      "min": 4,
+      "max": 4
+    },
+    {
+      "name": "GAMMA.INV",
+      "category": "Statistics",
+      "min": 3,
+      "max": 3
+    },
+    {
+      "name": "GAMMAINV",
+      "category": "Statistics",
+      "min": 3,
+      "max": 3
+    },
+    {
+      "name": "EXPON.DIST",
+      "category": "Statistics",
+      "min": 3,
+      "max": 4
+    },
+    {
+      "name": "EXPONDIST",
+      "category": "Statistics",
+      "min": 3,
+      "max": 4
+    },
+    {
+      "name": "WEIBULL.DIST",
+      "category": "Statistics",
+      "min": 4,
+      "max": 4
+    },
+    {
+      "name": "WEIBULL",
+      "category": "Statistics",
+      "min": 4,
+      "max": 4
+    },
+    {
+      "name": "POISSON",
+      "category": "Statistics",
+      "min": 3,
+      "max": 3
+    },
+    {
+      "name": "POISSON.DIST",
+      "category": "Statistics",
+      "min": 3,
+      "max": 3
+    },
+    {
+      "name": "BINOM.DIST",
+      "category": "Statistics",
+      "min": 3,
+      "max": 4
+    },
+    {
+      "name": "BINOMDIST",
+      "category": "Statistics",
+      "min": 3,
+      "max": 4
+    },
+    {
+      "name": "NEGBINOM.DIST",
+      "category": "Statistics",
+      "min": 3,
+      "max": 4
+    },
+    {
+      "name": "NEGBINOMDIST",
+      "category": "Statistics",
+      "min": 3,
+      "max": 3
+    },
+    {
+      "name": "BINOM.INV",
+      "category": "Statistics",
+      "min": 3,
+      "max": 3
+    },
+    {
+      "name": "CRITBINOM",
+      "category": "Statistics",
+      "min": 3,
+      "max": 3
+    },
+    {
+      "name": "BINOM.DIST.RANGE",
+      "category": "Statistics",
+      "min": 3,
+      "max": 4
+    },
+    {
+      "name": "HYPGEOM.DIST",
+      "category": "Statistics",
+      "min": 4,
+      "max": 5
+    },
+    {
+      "name": "HYPGEOMDIST",
+      "category": "Statistics",
+      "min": 4,
+      "max": 4
+    },
+    {
+      "name": "CHISQ.DIST",
+      "category": "Statistics",
+      "min": 2,
+      "max": 3
+    },
+    {
+      "name": "CHISQ.DIST.RT",
+      "category": "Statistics",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "CHIDIST",
+      "category": "Statistics",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "CHISQ.INV",
+      "category": "Statistics",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "CHISQ.INV.RT",
+      "category": "Statistics",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "CHIINV",
+      "category": "Statistics",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "T.DIST",
+      "category": "Statistics",
+      "min": 2,
+      "max": 3
+    },
+    {
+      "name": "T.DIST.RT",
+      "category": "Statistics",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "T.DIST.2T",
+      "category": "Statistics",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "TDIST",
+      "category": "Statistics",
+      "min": 2,
+      "max": 3
+    },
+    {
+      "name": "T.INV",
+      "category": "Statistics",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "T.INV.2T",
+      "category": "Statistics",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "TINV",
+      "category": "Statistics",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "F.DIST",
+      "category": "Statistics",
+      "min": 3,
+      "max": 4
+    },
+    {
+      "name": "F.DIST.RT",
+      "category": "Statistics",
+      "min": 3,
+      "max": 3
+    },
+    {
+      "name": "FDIST",
+      "category": "Statistics",
+      "min": 3,
+      "max": 3
+    },
+    {
+      "name": "F.INV",
+      "category": "Statistics",
+      "min": 3,
+      "max": 3
+    },
+    {
+      "name": "F.INV.RT",
+      "category": "Statistics",
+      "min": 3,
+      "max": 3
+    },
+    {
+      "name": "FINV",
+      "category": "Statistics",
+      "min": 3,
+      "max": 3
+    },
+    {
+      "name": "CONFIDENCE",
+      "category": "Statistics",
+      "min": 3,
+      "max": 3
+    },
+    {
+      "name": "CONFIDENCE.NORM",
+      "category": "Statistics",
+      "min": 3,
+      "max": 3
+    },
+    {
+      "name": "CONFIDENCE.T",
+      "category": "Statistics",
+      "min": 3,
+      "max": 3
+    },
+    {
+      "name": "PMT",
+      "category": "Financial",
+      "min": 3,
+      "max": 5
+    },
+    {
+      "name": "PV",
+      "category": "Financial",
+      "min": 3,
+      "max": 5
+    },
+    {
+      "name": "FV",
+      "category": "Financial",
+      "min": 3,
+      "max": 5
+    },
+    {
+      "name": "NPER",
+      "category": "Financial",
+      "min": 3,
+      "max": 5
+    },
+    {
+      "name": "RATE",
+      "category": "Financial",
+      "min": 3,
+      "max": 6
+    },
+    {
+      "name": "IPMT",
+      "category": "Financial",
+      "min": 4,
+      "max": 6
+    },
+    {
+      "name": "PPMT",
+      "category": "Financial",
+      "min": 4,
+      "max": 6
+    },
+    {
+      "name": "NPV",
+      "category": "Financial",
+      "min": 2,
+      "max": 255
+    },
+    {
+      "name": "IRR",
+      "category": "Financial",
+      "min": 1,
+      "max": 2
+    },
+    {
+      "name": "MIRR",
+      "category": "Financial",
+      "min": 3,
+      "max": 3
+    },
+    {
+      "name": "XNPV",
+      "category": "Financial",
+      "min": 2,
+      "max": 3
+    },
+    {
+      "name": "XIRR",
+      "category": "Financial",
+      "min": 2,
+      "max": 3
+    },
+    {
+      "name": "EFFECT",
+      "category": "Financial",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "NOMINAL",
+      "category": "Financial",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "RRI",
+      "category": "Financial",
+      "min": 3,
+      "max": 3
+    },
+    {
+      "name": "PDURATION",
+      "category": "Financial",
+      "min": 3,
+      "max": 3
+    },
+    {
+      "name": "SLN",
+      "category": "Financial",
+      "min": 3,
+      "max": 5
+    },
+    {
+      "name": "SYD",
+      "category": "Financial",
+      "min": 4,
+      "max": 4
+    },
+    {
+      "name": "DDB",
+      "category": "Financial",
+      "min": 4,
+      "max": 5
+    },
+    {
+      "name": "DB",
+      "category": "Financial",
+      "min": 4,
+      "max": 5
+    },
+    {
+      "name": "DOLLARDE",
+      "category": "Financial",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "DOLLARFR",
+      "category": "Financial",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "ISPMT",
+      "category": "Financial",
+      "min": 4,
+      "max": 4
+    },
+    {
+      "name": "CUMIPMT",
+      "category": "Financial",
+      "min": 6,
+      "max": 6
+    },
+    {
+      "name": "CUMPRINC",
+      "category": "Financial",
+      "min": 6,
+      "max": 6
+    },
+    {
+      "name": "DELTA",
+      "category": "Engineering",
+      "min": 1,
+      "max": 2
+    },
+    {
+      "name": "GESTEP",
+      "category": "Engineering",
+      "min": 1,
+      "max": 2
+    },
+    {
+      "name": "BITAND",
+      "category": "Engineering",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "BITOR",
+      "category": "Engineering",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "BITXOR",
+      "category": "Engineering",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "BITLSHIFT",
+      "category": "Engineering",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "BITRSHIFT",
+      "category": "Engineering",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "BIN2OCT",
+      "category": "Engineering",
+      "min": 1,
+      "max": 2
+    },
+    {
+      "name": "BIN2HEX",
+      "category": "Engineering",
+      "min": 1,
+      "max": 2
+    },
+    {
+      "name": "BIN2DEC",
+      "category": "Engineering",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "OCT2BIN",
+      "category": "Engineering",
+      "min": 1,
+      "max": 2
+    },
+    {
+      "name": "OCT2HEX",
+      "category": "Engineering",
+      "min": 1,
+      "max": 2
+    },
+    {
+      "name": "OCT2DEC",
+      "category": "Engineering",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "HEX2BIN",
+      "category": "Engineering",
+      "min": 1,
+      "max": 2
+    },
+    {
+      "name": "HEX2OCT",
+      "category": "Engineering",
+      "min": 1,
+      "max": 2
+    },
+    {
+      "name": "HEX2DEC",
+      "category": "Engineering",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "DEC2BIN",
+      "category": "Engineering",
+      "min": 1,
+      "max": 2
+    },
+    {
+      "name": "DEC2OCT",
+      "category": "Engineering",
+      "min": 1,
+      "max": 2
+    },
+    {
+      "name": "DEC2HEX",
+      "category": "Engineering",
+      "min": 1,
+      "max": 2
+    },
+    {
+      "name": "COMPLEX",
+      "category": "Engineering",
+      "min": 2,
+      "max": 3
+    },
+    {
+      "name": "IMREAL",
+      "category": "Engineering",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "IMAGINARY",
+      "category": "Engineering",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "IMABS",
+      "category": "Engineering",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "IMARGUMENT",
+      "category": "Engineering",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "IMCONJUGATE",
+      "category": "Engineering",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "IMLN",
+      "category": "Engineering",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "IMLOG10",
+      "category": "Engineering",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "IMLOG2",
+      "category": "Engineering",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "IMEXP",
+      "category": "Engineering",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "IMSQRT",
+      "category": "Engineering",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "IMSIN",
+      "category": "Engineering",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "IMCOS",
+      "category": "Engineering",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "IMTAN",
+      "category": "Engineering",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "IMSINH",
+      "category": "Engineering",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "IMCOSH",
+      "category": "Engineering",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "IMCOT",
+      "category": "Engineering",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "IMSEC",
+      "category": "Engineering",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "IMCSC",
+      "category": "Engineering",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "IMSECH",
+      "category": "Engineering",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "IMCSCH",
+      "category": "Engineering",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "IMSUM",
+      "category": "Engineering",
+      "min": 2,
+      "max": 255
+    },
+    {
+      "name": "IMPRODUCT",
+      "category": "Engineering",
+      "min": 2,
+      "max": 255
+    },
+    {
+      "name": "IMSUB",
+      "category": "Engineering",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "IMDIV",
+      "category": "Engineering",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "IMPOWER",
+      "category": "Engineering",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "ROW",
+      "category": "Lookup",
+      "min": 0,
+      "max": 1
+    },
+    {
+      "name": "COLUMN",
+      "category": "Lookup",
+      "min": 0,
+      "max": 1
+    },
+    {
+      "name": "ROWS",
+      "category": "Lookup",
+      "min": 0,
+      "max": 1
+    },
+    {
+      "name": "COLUMNS",
+      "category": "Lookup",
+      "min": 0,
+      "max": 1
+    },
+    {
+      "name": "ADDRESS",
+      "category": "Lookup",
+      "min": 2,
+      "max": 5
+    },
+    {
+      "name": "CHOOSE",
+      "category": "Lookup",
+      "min": 2,
+      "max": 255
+    },
+    {
+      "name": "INDEX",
+      "category": "Lookup",
+      "min": 2,
+      "max": 4
+    },
+    {
+      "name": "MATCH",
+      "category": "Lookup",
+      "min": 2,
+      "max": 4
+    },
+    {
+      "name": "XMATCH",
+      "category": "Lookup",
+      "min": 2,
+      "max": 4
+    },
+    {
+      "name": "HLOOKUP",
+      "category": "Lookup",
+      "min": 2,
+      "max": 4
+    },
+    {
+      "name": "LOOKUP",
+      "category": "Lookup",
+      "min": 2,
+      "max": 3
+    },
+    {
+      "name": "AVERAGEIFS",
+      "category": "Conditional",
+      "min": 3,
+      "max": 255
+    },
+    {
+      "name": "MINIFS",
+      "category": "Conditional",
+      "min": 3,
+      "max": 255
+    },
+    {
+      "name": "MAXIFS",
+      "category": "Conditional",
+      "min": 3,
+      "max": 255
+    },
+    {
+      "name": "SUBTOTAL",
+      "category": "Math",
+      "min": 2,
+      "max": 255
+    },
+    {
+      "name": "SEQUENCE",
+      "category": "Lookup",
+      "min": 1,
+      "max": 4
+    },
+    {
+      "name": "RANDARRAY",
+      "category": "Lookup",
+      "min": 0,
+      "max": 5
+    },
+    {
+      "name": "TRANSPOSE",
+      "category": "Lookup",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "CHOOSECOLS",
+      "category": "Lookup",
+      "min": 2,
+      "max": 255
+    },
+    {
+      "name": "CHOOSEROWS",
+      "category": "Lookup",
+      "min": 2,
+      "max": 255
+    },
+    {
+      "name": "TAKE",
+      "category": "Lookup",
+      "min": 2,
+      "max": 3
+    },
+    {
+      "name": "DROP",
+      "category": "Lookup",
+      "min": 2,
+      "max": 3
+    },
+    {
+      "name": "HSTACK",
+      "category": "Lookup",
+      "min": 1,
+      "max": 255
+    },
+    {
+      "name": "VSTACK",
+      "category": "Lookup",
+      "min": 1,
+      "max": 255
+    },
+    {
+      "name": "TOCOL",
+      "category": "Lookup",
+      "min": 1,
+      "max": 3
+    },
+    {
+      "name": "TOROW",
+      "category": "Lookup",
+      "min": 1,
+      "max": 3
+    },
+    {
+      "name": "WRAPROWS",
+      "category": "Lookup",
+      "min": 2,
+      "max": 3
+    },
+    {
+      "name": "WRAPCOLS",
+      "category": "Lookup",
+      "min": 2,
+      "max": 3
+    },
+    {
+      "name": "EXPAND",
+      "category": "Lookup",
+      "min": 2,
+      "max": 4
+    },
+    {
+      "name": "UNIQUE",
+      "category": "Lookup",
+      "min": 1,
+      "max": 3
+    },
+    {
+      "name": "SORT",
+      "category": "Lookup",
+      "min": 1,
+      "max": 4
+    },
+    {
+      "name": "FILTER",
+      "category": "Lookup",
+      "min": 2,
+      "max": 3
+    },
+    {
+      "name": "MUNIT",
+      "category": "Math",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "MDETERM",
+      "category": "Math",
+      "min": 1,
+      "max": 2
+    },
+    {
+      "name": "MINVERSE",
+      "category": "Math",
+      "min": 1,
+      "max": 2
+    },
+    {
+      "name": "MMULT",
+      "category": "Math",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "LET",
+      "category": "Logical",
+      "min": 3,
+      "max": 255
+    },
+    {
+      "name": "LAMBDA",
+      "category": "Logical",
+      "min": 1,
+      "max": 254
+    },
+    {
+      "name": "MAP",
+      "category": "Logical",
+      "min": 2,
+      "max": 255
+    },
+    {
+      "name": "BYROW",
+      "category": "Logical",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "BYCOL",
+      "category": "Logical",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "REDUCE",
+      "category": "Logical",
+      "min": 3,
+      "max": 3
+    },
+    {
+      "name": "SCAN",
+      "category": "Logical",
+      "min": 3,
+      "max": 3
+    },
+    {
+      "name": "MAKEARRAY",
+      "category": "Logical",
+      "min": 3,
+      "max": 3
+    },
+    {
+      "name": "ISOMITTED",
+      "category": "Information",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "TEXTBEFORE",
+      "category": "Text",
+      "min": 2,
+      "max": 6
+    },
+    {
+      "name": "TEXTAFTER",
+      "category": "Text",
+      "min": 2,
+      "max": 6
+    },
+    {
+      "name": "TEXTSPLIT",
+      "category": "Text",
+      "min": 2,
+      "max": 6
+    },
+    {
+      "name": "VALUETOTEXT",
+      "category": "Text",
+      "min": 1,
+      "max": 2
+    },
+    {
+      "name": "ARRAYTOTEXT",
+      "category": "Text",
+      "min": 1,
+      "max": 2
+    },
+    {
+      "name": "ENCODEURL",
+      "category": "Text",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "HYPERLINK",
+      "category": "Lookup",
+      "min": 1,
+      "max": 2
+    },
+    {
+      "name": "SHEET",
+      "category": "Information",
+      "min": 0,
+      "max": 1
+    },
+    {
+      "name": "SHEETS",
+      "category": "Information",
+      "min": 0,
+      "max": 1
+    },
+    {
+      "name": "FVSCHEDULE",
+      "category": "Financial",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "GAUSS",
+      "category": "Statistics",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "PHI",
+      "category": "Statistics",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "PERCENTOF",
+      "category": "Statistics",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "PERCENTRANK",
+      "category": "Statistics",
+      "min": 2,
+      "max": 3
+    },
+    {
+      "name": "PERCENTRANK.INC",
+      "category": "Statistics",
+      "min": 2,
+      "max": 3
+    },
+    {
+      "name": "PERCENTRANK.EXC",
+      "category": "Statistics",
+      "min": 2,
+      "max": 3
+    },
+    {
+      "name": "MODE.MULT",
+      "category": "Statistics",
+      "min": 1,
+      "max": 255
+    },
+    {
+      "name": "FREQUENCY",
+      "category": "Statistics",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "PROB",
+      "category": "Statistics",
+      "min": 3,
+      "max": 4
+    },
+    {
+      "name": "Z.TEST",
+      "category": "Statistics",
+      "min": 2,
+      "max": 3
+    },
+    {
+      "name": "ZTEST",
+      "category": "Statistics",
+      "min": 2,
+      "max": 3
+    },
+    {
+      "name": "F.TEST",
+      "category": "Statistics",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "FTEST",
+      "category": "Statistics",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "T.TEST",
+      "category": "Statistics",
+      "min": 4,
+      "max": 4
+    },
+    {
+      "name": "TTEST",
+      "category": "Statistics",
+      "min": 4,
+      "max": 4
+    },
+    {
+      "name": "CHISQ.TEST",
+      "category": "Statistics",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "CHITEST",
+      "category": "Statistics",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "DSUM",
+      "category": "Database",
+      "min": 3,
+      "max": 3
+    },
+    {
+      "name": "DAVERAGE",
+      "category": "Database",
+      "min": 3,
+      "max": 3
+    },
+    {
+      "name": "DCOUNT",
+      "category": "Database",
+      "min": 3,
+      "max": 3
+    },
+    {
+      "name": "DCOUNTA",
+      "category": "Database",
+      "min": 3,
+      "max": 3
+    },
+    {
+      "name": "DMAX",
+      "category": "Database",
+      "min": 3,
+      "max": 3
+    },
+    {
+      "name": "DMIN",
+      "category": "Database",
+      "min": 3,
+      "max": 3
+    },
+    {
+      "name": "DPRODUCT",
+      "category": "Database",
+      "min": 3,
+      "max": 3
+    },
+    {
+      "name": "DGET",
+      "category": "Database",
+      "min": 3,
+      "max": 3
+    },
+    {
+      "name": "DVAR",
+      "category": "Database",
+      "min": 3,
+      "max": 3
+    },
+    {
+      "name": "DVARP",
+      "category": "Database",
+      "min": 3,
+      "max": 3
+    },
+    {
+      "name": "DSTDEV",
+      "category": "Database",
+      "min": 3,
+      "max": 3
+    },
+    {
+      "name": "DSTDEVP",
+      "category": "Database",
+      "min": 3,
+      "max": 3
+    },
+    {
+      "name": "COUPDAYBS",
+      "category": "Financial",
+      "min": 3,
+      "max": 4
+    },
+    {
+      "name": "COUPDAYS",
+      "category": "Financial",
+      "min": 3,
+      "max": 4
+    },
+    {
+      "name": "COUPDAYSNC",
+      "category": "Financial",
+      "min": 3,
+      "max": 4
+    },
+    {
+      "name": "COUPNCD",
+      "category": "Financial",
+      "min": 3,
+      "max": 4
+    },
+    {
+      "name": "COUPNUM",
+      "category": "Financial",
+      "min": 3,
+      "max": 4
+    },
+    {
+      "name": "COUPPCD",
+      "category": "Financial",
+      "min": 3,
+      "max": 4
+    },
+    {
+      "name": "PRICE",
+      "category": "Financial",
+      "min": 6,
+      "max": 7
+    },
+    {
+      "name": "YIELD",
+      "category": "Financial",
+      "min": 6,
+      "max": 7
+    },
+    {
+      "name": "DURATION",
+      "category": "Financial",
+      "min": 5,
+      "max": 6
+    },
+    {
+      "name": "MDURATION",
+      "category": "Financial",
+      "min": 5,
+      "max": 6
+    },
+    {
+      "name": "DISC",
+      "category": "Financial",
+      "min": 4,
+      "max": 5
+    },
+    {
+      "name": "INTRATE",
+      "category": "Financial",
+      "min": 4,
+      "max": 5
+    },
+    {
+      "name": "PRICEDISC",
+      "category": "Financial",
+      "min": 4,
+      "max": 5
+    },
+    {
+      "name": "YIELDDISC",
+      "category": "Financial",
+      "min": 4,
+      "max": 5
+    },
+    {
+      "name": "RECEIVED",
+      "category": "Financial",
+      "min": 4,
+      "max": 5
+    },
+    {
+      "name": "PRICEMAT",
+      "category": "Financial",
+      "min": 5,
+      "max": 6
+    },
+    {
+      "name": "YIELDMAT",
+      "category": "Financial",
+      "min": 5,
+      "max": 6
+    },
+    {
+      "name": "ACCRINTM",
+      "category": "Financial",
+      "min": 3,
+      "max": 5
+    },
+    {
+      "name": "TBILLPRICE",
+      "category": "Financial",
+      "min": 3,
+      "max": 3
+    },
+    {
+      "name": "TBILLYIELD",
+      "category": "Financial",
+      "min": 3,
+      "max": 3
+    },
+    {
+      "name": "TBILLEQ",
+      "category": "Financial",
+      "min": 3,
+      "max": 3
+    },
+    {
+      "name": "VDB",
+      "category": "Financial",
+      "min": 5,
+      "max": 7
+    },
+    {
+      "name": "OFFSET",
+      "category": "Lookup",
+      "min": 3,
+      "max": 5
+    },
+    {
+      "name": "INDIRECT",
+      "category": "Lookup",
+      "min": 1,
+      "max": 2
+    },
+    {
+      "name": "AREAS",
+      "category": "Lookup",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "SORTBY",
+      "category": "Lookup",
+      "min": 3,
+      "max": 255
+    },
+    {
+      "name": "TRIMRANGE",
+      "category": "Lookup",
+      "min": 1,
+      "max": 3
+    },
+    {
+      "name": "TEXT",
+      "category": "Text",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "CONVERT",
+      "category": "Engineering",
+      "min": 3,
+      "max": 3
+    },
+    {
+      "name": "LINEST",
+      "category": "Statistics",
+      "min": 1,
+      "max": 4
+    },
+    {
+      "name": "LOGEST",
+      "category": "Statistics",
+      "min": 1,
+      "max": 4
+    },
+    {
+      "name": "TREND",
+      "category": "Statistics",
+      "min": 1,
+      "max": 4
+    },
+    {
+      "name": "GROWTH",
+      "category": "Statistics",
+      "min": 1,
+      "max": 4
+    },
+    {
+      "name": "AGGREGATE",
+      "category": "Math",
+      "min": 3,
+      "max": 255
+    },
+    {
+      "name": "LEFTB",
+      "category": "Text",
+      "min": 1,
+      "max": 2
+    },
+    {
+      "name": "RIGHTB",
+      "category": "Text",
+      "min": 1,
+      "max": 2
+    },
+    {
+      "name": "MIDB",
+      "category": "Text",
+      "min": 3,
+      "max": 3
+    },
+    {
+      "name": "LENB",
+      "category": "Text",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "REPLACEB",
+      "category": "Text",
+      "min": 4,
+      "max": 4
+    },
+    {
+      "name": "SEARCHB",
+      "category": "Text",
+      "min": 2,
+      "max": 3
+    },
+    {
+      "name": "FINDB",
+      "category": "Text",
+      "min": 2,
+      "max": 3
+    },
+    {
+      "name": "ASC",
+      "category": "Text",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "JIS",
+      "category": "Text",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "DBCS",
+      "category": "Text",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "BAHTTEXT",
+      "category": "Text",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "name": "BESSELI",
+      "category": "Engineering",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "BESSELJ",
+      "category": "Engineering",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "BESSELK",
+      "category": "Engineering",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "BESSELY",
+      "category": "Engineering",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "EUROCONVERT",
+      "category": "Financial",
+      "min": 3,
+      "max": 5
+    },
+    {
+      "name": "CELL",
+      "category": "Information",
+      "min": 1,
+      "max": 2
+    },
+    {
+      "name": "REGEXTEST",
+      "category": "Text",
+      "min": 2,
+      "max": 3
+    },
+    {
+      "name": "REGEXEXTRACT",
+      "category": "Text",
+      "min": 2,
+      "max": 4
+    },
+    {
+      "name": "REGEXREPLACE",
+      "category": "Text",
+      "min": 3,
+      "max": 5
+    },
+    {
+      "name": "ACCRINT",
+      "category": "Financial",
+      "min": 6,
+      "max": 8
+    },
+    {
+      "name": "AMORLINC",
+      "category": "Financial",
+      "min": 6,
+      "max": 7
+    },
+    {
+      "name": "AMORDEGRC",
+      "category": "Financial",
+      "min": 6,
+      "max": 7
+    },
+    {
+      "name": "ODDFPRICE",
+      "category": "Financial",
+      "min": 8,
+      "max": 9
+    },
+    {
+      "name": "ODDFYIELD",
+      "category": "Financial",
+      "min": 8,
+      "max": 9
+    },
+    {
+      "name": "ODDLPRICE",
+      "category": "Financial",
+      "min": 7,
+      "max": 8
+    },
+    {
+      "name": "ODDLYIELD",
+      "category": "Financial",
+      "min": 7,
+      "max": 8
+    },
+    {
+      "name": "GROUPBY",
+      "category": "Lookup",
+      "min": 3,
+      "max": 8
+    },
+    {
+      "name": "PIVOTBY",
+      "category": "Lookup",
+      "min": 4,
+      "max": 11
+    },
+    {
+      "name": "FILTERXML",
+      "category": "Web",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "name": "CALL",
+      "category": "Compatibility",
+      "min": 3,
+      "max": 255,
+      "requiresProvider": true
+    },
+    {
+      "name": "REGISTER.ID",
+      "category": "Compatibility",
+      "min": 2,
+      "max": 3,
+      "requiresProvider": true
+    },
+    {
+      "name": "CUBEKPIMEMBER",
+      "category": "Cube",
+      "min": 3,
+      "max": 4,
+      "requiresProvider": true
+    },
+    {
+      "name": "CUBEMEMBER",
+      "category": "Cube",
+      "min": 2,
+      "max": 3,
+      "requiresProvider": true
+    },
+    {
+      "name": "CUBEMEMBERPROPERTY",
+      "category": "Cube",
+      "min": 3,
+      "max": 3,
+      "requiresProvider": true
+    },
+    {
+      "name": "CUBERANKEDMEMBER",
+      "category": "Cube",
+      "min": 3,
+      "max": 4,
+      "requiresProvider": true
+    },
+    {
+      "name": "CUBESET",
+      "category": "Cube",
+      "min": 2,
+      "max": 5,
+      "requiresProvider": true
+    },
+    {
+      "name": "CUBESETCOUNT",
+      "category": "Cube",
+      "min": 1,
+      "max": 1,
+      "requiresProvider": true
+    },
+    {
+      "name": "CUBEVALUE",
+      "category": "Cube",
+      "min": 1,
+      "max": 255,
+      "requiresProvider": true
+    },
+    {
+      "name": "DETECTLANGUAGE",
+      "category": "Web",
+      "min": 1,
+      "max": 1,
+      "requiresProvider": true
+    },
+    {
+      "name": "TRANSLATE",
+      "category": "Web",
+      "min": 1,
+      "max": 3,
+      "requiresProvider": true
+    },
+    {
+      "name": "WEBSERVICE",
+      "category": "Web",
+      "min": 1,
+      "max": 1,
+      "requiresProvider": true
+    },
+    {
+      "name": "RTD",
+      "category": "Lookup",
+      "min": 3,
+      "max": 255,
+      "requiresProvider": true
+    },
+    {
+      "name": "STOCKHISTORY",
+      "category": "Financial",
+      "min": 2,
+      "max": 11,
+      "requiresProvider": true
+    },
+    {
+      "name": "IMAGE",
+      "category": "Lookup",
+      "min": 1,
+      "max": 5,
+      "requiresProvider": true
+    },
+    {
+      "name": "GETPIVOTDATA",
+      "category": "Lookup",
+      "min": 2,
+      "max": 254,
+      "requiresProvider": true
+    },
+    {
+      "name": "INFO",
+      "category": "Information",
+      "min": 1,
+      "max": 1,
+      "requiresProvider": true
+    },
+    {
+      "name": "PHONETIC",
+      "category": "Text",
+      "min": 1,
+      "max": 1,
+      "requiresProvider": true
+    },
+    {
+      "name": "FIELDVALUE",
+      "category": "Lookup",
+      "min": 2,
+      "max": 2,
+      "requiresProvider": true
+    },
+    {
+      "name": "FORECAST.ETS",
+      "category": "Statistics",
+      "min": 3,
+      "max": 6,
+      "approximate": true
+    },
+    {
+      "name": "FORECAST.ETS.SEASONALITY",
+      "category": "Statistics",
+      "min": 2,
+      "max": 4,
+      "approximate": true
+    },
+    {
+      "name": "FORECAST.ETS.STAT",
+      "category": "Statistics",
+      "min": 3,
+      "max": 6,
+      "approximate": true
+    },
+    {
+      "name": "FORECAST.ETS.CONFINT",
+      "category": "Statistics",
+      "min": 3,
+      "max": 7,
+      "approximate": true
+    }
+  ]
+}
